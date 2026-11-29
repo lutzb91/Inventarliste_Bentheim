@@ -8,6 +8,7 @@ Kleine Web-App zum Durchsuchen der Inventarliste: In welcher Kiste liegt was?
 
 ## Liste aktualisieren
 
+0. Aktuellen Stand zurückholen: `node tools/entschluesseln.mjs > inventar.txt`
 1. Liste als Textdatei speichern, z. B. `inventar.txt` (wird von Git ignoriert), eine Zeile pro Gegenstand (ohne Mengenangabe gilt Menge 1):
    ```
    3x Verlängerungskabel (12)
